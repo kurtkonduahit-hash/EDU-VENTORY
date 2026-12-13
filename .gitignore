@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+BACKEND/educore.sqlite
+BACKEND/educore.sqlite-shm
+BACKEND/educore.sqlite-wal
+BACKEND/*.log
+BACKEND/src/uploads/
