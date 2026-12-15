@@ -127,7 +127,7 @@ function App() {
   return (
     <div className="student-app">
       <aside className={`student-sidebar ${mobileOpen ? 'open' : ''}`}>
-        <div className="student-brand"><div className="student-brand-mark"><GraduationCap size={24}/></div><div><strong>EduCore</strong><small>Student Portal</small></div></div>
+        <div className="student-brand"><div className="student-brand-mark"><GraduationCap size={24}/></div><div><strong>SCOLVIX</strong><small>Student Portal</small></div></div>
         <button className="student-mobile-close" aria-label="Close navigation" onClick={() => setMobileOpen(false)}><X size={18}/></button>
         <div className="student-nav-label">MY SCHOOL</div>
         <nav className="student-nav" aria-label="Student navigation">
@@ -175,7 +175,7 @@ function Dashboard({ navigate, summary }: { navigate: (page: Page) => void; summ
     </section>
 
     <section className="student-dashboard-grid">
-      <div className="student-panel progress-panel"><div className="student-panel-heading"><div><h2>Academic progress</h2><p>Your performance across the term</p></div><button onClick={() => navigate('Results')}>View results <ChevronRight size={14}/></button></div><div className="student-progress-chart"><ResponsiveContainer width="100%" height="100%"><AreaChart data={progress} margin={{ top: 8, right: 8, left: -22, bottom: 0 }}><defs><linearGradient id="studentProgress" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2877e8" stopOpacity=".18"/><stop offset="1" stopColor="#2877e8" stopOpacity="0"/></linearGradient></defs><CartesianGrid stroke="#edf1f6" vertical={false}/><XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill:'#8794a6',fontSize:9 }}/><YAxis domain={[60,100]} axisLine={false} tickLine={false} tick={{ fill:'#8794a6',fontSize:9 }}/><Tooltip/><Area type="monotone" dataKey="score" stroke="#2877e8" strokeWidth={2.5} fill="url(#studentProgress)"/></AreaChart></ResponsiveContainer></div></div>
+      <div className="student-panel progress-panel"><div className="student-panel-heading"><div><h2>Academic progress</h2><p>Your performance across the term</p></div><button onClick={() => navigate('Results')}>View results <ChevronRight size={14}/></button></div><div className="student-progress-chart"><ResponsiveContainer width="100%" height="100%"><AreaChart data={progress} margin={{ top: 8, right: 8, left: -22, bottom: 0 }}><defs><linearGradient id="studentProgress" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2f7865" stopOpacity=".18"/><stop offset="1" stopColor="#2f7865" stopOpacity="0"/></linearGradient></defs><CartesianGrid stroke="#edf1f6" vertical={false}/><XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill:'#8794a6',fontSize:9 }}/><YAxis domain={[60,100]} axisLine={false} tickLine={false} tick={{ fill:'#8794a6',fontSize:9 }}/><Tooltip/><Area type="monotone" dataKey="score" stroke="#2f7865" strokeWidth={2.5} fill="url(#studentProgress)"/></AreaChart></ResponsiveContainer></div></div>
 
       <div className="student-panel today-panel"><div className="student-panel-heading"><div><h2>Today's classes</h2><p>Thursday, 12 March</p></div><button onClick={() => navigate('My timetable')}>Full timetable <ChevronRight size={14}/></button></div><div className="today-list">{schedule.map((item)=><div className="today-row" key={item.time}><time>{item.time}</time><i className={item.tone}/><div><strong>{item.subject}</strong><small>{item.room}</small></div></div>)}</div></div>
     </section>

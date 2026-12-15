@@ -15,7 +15,7 @@ async function audit(req, action, target) {
     .run(req.schoolId ?? req.user?.schoolId ?? null, req.user?.sub ?? null, action, target, req.ip)
 }
 
-app.get('/api/health', (_req, res) => res.json({ status: 'ok', service: 'EduCore API' }))
+app.get('/api/health', (_req, res) => res.json({ status: 'ok', service: 'SCOLVIX API' }))
 app.get('/api/sync/revision', authenticate, async (_req, res) => {
   const result = await db.prepare('SELECT COALESCE(MAX(id),0) AS revision FROM audit_logs').get()
   res.json({ revision: Number(result.revision) })
@@ -318,10 +318,10 @@ async function start() {
   await migrate()
   if (process.env.SEED_DEMO_DATA === 'true') await seed()
   const port = Number(process.env.PORT || 4000)
-  app.listen(port, () => console.log(`EduCore API listening on http://127.0.0.1:${port}`))
+  app.listen(port, () => console.log(`SCOLVIX API listening on http://127.0.0.1:${port}`))
 }
 
 start().catch((error) => {
-  console.error('Failed to start EduCore API:', error)
+  console.error('Failed to start SCOLVIX API:', error)
   process.exitCode = 1
 })

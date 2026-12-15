@@ -97,7 +97,7 @@ export default function App() {
 
   return <div className="parent-app">
     <aside className={mobileOpen ? 'parent-sidebar open' : 'parent-sidebar'}>
-      <div className="parent-brand"><div><GraduationCap size={24}/></div><strong>EduCore<small>Parent Portal</small></strong></div>
+      <div className="parent-brand"><div><GraduationCap size={24}/></div><strong>SCOLVIX<small>Parent Portal</small></strong></div>
       <button className="parent-close" aria-label="Close navigation" onClick={() => setMobileOpen(false)}><X size={18}/></button>
       <nav>{navigation.map(([label, Icon]) => <button key={label} className={page === label ? 'active' : ''} onClick={() => { setPage(label); setMobileOpen(false) }}><Icon size={18}/><span>{label}</span></button>)}</nav>
       <div className="parent-sidebar-footer"><button><CircleHelp size={17}/> Support</button></div>

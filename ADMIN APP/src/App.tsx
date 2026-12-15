@@ -100,7 +100,7 @@ const trendData = [
   { month: 'May', received: 176, issued: 158 },
   { month: 'Jun', received: 246, issued: 184 },
 ]
-const chartColors = ['#2877e8', '#42b983', '#f4a62a', '#8e73d6', '#e8795b']
+const chartColors = ['#2f7865', '#d79a3d', '#86a997', '#8e73d6', '#c96f5d']
 
 function readItems(): InventoryItem[] {
   try {
@@ -235,7 +235,7 @@ function App() {
     <>
       <div className="brand">
         <div className="brand-mark"><BookOpen size={25} strokeWidth={2.2} /><span /></div>
-        <div><strong>EDUCORE</strong><small>School Operations</small></div>
+        <div><strong>SCOLVIX</strong><small>School Operations</small></div>
       </div>
       <div className="nav-caption">WORKSPACE</div>
       <nav className="side-nav" aria-label="Main navigation">
@@ -290,7 +290,7 @@ function App() {
               <div className="panel movement-panel">
                 <div className="panel-heading"><div><h2>Stock movement</h2><p>Items received and issued this year</p></div><button className="quiet-select" onClick={() => navigate('Reports')}>This year <ChevronDown size={14} /></button></div>
                 <div className="chart-legend"><span><i className="legend-dot received-dot" /> Received</span><span><i className="legend-dot issued-dot" /> Issued</span></div>
-                <div className="movement-chart"><ResponsiveContainer width="100%" height="100%"><AreaChart data={trendData} margin={{ top: 8, right: 6, left: -18, bottom: 0 }}><defs><linearGradient id="receivedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#2877e8" stopOpacity={0.17} /><stop offset="95%" stopColor="#2877e8" stopOpacity={0} /></linearGradient><linearGradient id="issuedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#43b983" stopOpacity={0.13} /><stop offset="95%" stopColor="#43b983" stopOpacity={0} /></linearGradient></defs><CartesianGrid stroke="#e9eef6" vertical={false} /><XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#8a97aa', fontSize: 11 }} dy={8} /><YAxis axisLine={false} tickLine={false} tick={{ fill: '#8a97aa', fontSize: 11 }} /><Tooltip contentStyle={{ border: '1px solid #e6ebf2', borderRadius: 8, boxShadow: '0 8px 24px #172a4614' }} /><Area type="monotone" dataKey="received" name="Received" stroke="#2877e8" strokeWidth={2.5} fill="url(#receivedFill)" /><Area type="monotone" dataKey="issued" name="Issued" stroke="#43b983" strokeWidth={2.5} fill="url(#issuedFill)" /></AreaChart></ResponsiveContainer></div>
+                <div className="movement-chart"><ResponsiveContainer width="100%" height="100%"><AreaChart data={trendData} margin={{ top: 8, right: 6, left: -18, bottom: 0 }}><defs><linearGradient id="receivedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#2f7865" stopOpacity={0.17} /><stop offset="95%" stopColor="#2f7865" stopOpacity={0} /></linearGradient><linearGradient id="issuedFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#d79a3d" stopOpacity={0.13} /><stop offset="95%" stopColor="#d79a3d" stopOpacity={0} /></linearGradient></defs><CartesianGrid stroke="#e9eef6" vertical={false} /><XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#8a97aa', fontSize: 11 }} dy={8} /><YAxis axisLine={false} tickLine={false} tick={{ fill: '#8a97aa', fontSize: 11 }} /><Tooltip contentStyle={{ border: '1px solid #e6ebf2', borderRadius: 8, boxShadow: '0 8px 24px #172a4614' }} /><Area type="monotone" dataKey="received" name="Received" stroke="#2f7865" strokeWidth={2.5} fill="url(#receivedFill)" /><Area type="monotone" dataKey="issued" name="Issued" stroke="#d79a3d" strokeWidth={2.5} fill="url(#issuedFill)" /></AreaChart></ResponsiveContainer></div>
               </div>
               <div className="panel category-panel">
                 <div className="panel-heading"><div><h2>By category</h2><p>Current units across your school</p></div><button className="icon-button small-icon" aria-label="View categories" onClick={() => navigate('Categories')}><ArrowUpRight size={17} /></button></div>
@@ -315,7 +315,7 @@ function App() {
           {page === 'Categories' && <BrowseView mode="category" items={items} onChoose={(name) => { setCategoryFilter(name); setPage('Inventory') }} />}
           {page === 'Locations' && <BrowseView mode="location" items={items} onChoose={(name) => { setLocationFilter(name); setPage('Inventory') }} />}
           {page === 'Reports' && <ReportsView items={items} activity={activity} categoryData={categoryData} totalUnits={totalUnits} totalValue={totalValue} onExport={exportCsv} />}
-          <footer className="page-footer"><span>EDUCORE Inventory <i /> Northfield Academy</span><span>Last synced just now <Check size={13} /></span></footer>
+          <footer className="page-footer"><span>SCOLVIX Inventory <i /> Northfield Academy</span><span>Last synced just now <Check size={13} /></span></footer>
         </div>
       </main>
 

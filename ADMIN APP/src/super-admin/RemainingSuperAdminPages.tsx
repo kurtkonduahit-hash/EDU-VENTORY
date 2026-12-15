@@ -4,7 +4,7 @@ import { Download, KeyRound, Megaphone, Plus, Search } from 'lucide-react'
 type SchoolLite = { id: string; name: string; region: string; admin: string; phone: string; email: string; students: number; status: 'Active'|'Pending'|'Suspended'; plan: 'Starter'|'Growth'|'Enterprise'; joined: string }
 type Audit = { id:string; actor:string; action:string; target:string; time:string }
 
-function PageHeading({title,subtitle,action}:{title:string;subtitle:string;action?:React.ReactNode}){return <div className="super-page-heading"><div><div className="super-eyebrow"><span/> EDUCORE PLATFORM <b>/</b> GLOBAL CONTROL</div><h1>{title}</h1><p>{subtitle}</p></div>{action}</div>}
+function PageHeading({title,subtitle,action}:{title:string;subtitle:string;action?:React.ReactNode}){return <div className="super-page-heading"><div><div className="super-eyebrow"><span/> SCOLVIX PLATFORM <b>/</b> GLOBAL CONTROL</div><h1>{title}</h1><p>{subtitle}</p></div>{action}</div>}
 
 export function SubscriptionsPage({schools,setSchools,addAudit,onNotice}:{schools:SchoolLite[];setSchools:(value:SchoolLite[])=>void;addAudit:(action:string,target:string)=>void;onNotice:(message:string)=>void}){
   const [filter,setFilter]=useState('All')

@@ -1,0 +1,90 @@
+:root {
+  --scolvix-forest: #214f43;
+  --scolvix-primary: #2f7865;
+  --scolvix-primary-hover: #276553;
+  --scolvix-canvas: #f6f5ef;
+  --scolvix-surface: #fffefa;
+  --scolvix-ink: #263a34;
+  --scolvix-muted: #687b72;
+  --scolvix-line: #e5e7df;
+  --scolvix-soft-green: #e7f2eb;
+  --scolvix-gold: #d79a3d;
+  --scolvix-focus: #79b4a1;
+}
+
+body {
+  color: var(--scolvix-ink);
+  background: var(--scolvix-canvas);
+}
+
+.student-sidebar {
+  background: linear-gradient(165deg, #28594b 0%, #1b4037 100%);
+}
+
+.student-brand-mark {
+  border-radius: 12px;
+  background: #ffffff14;
+}
+
+.student-nav button {
+  border-radius: 9px;
+}
+
+.student-nav button.active,
+.student-primary {
+  border-color: var(--scolvix-primary);
+  background: var(--scolvix-primary);
+}
+
+.student-primary:hover {
+  background: var(--scolvix-primary-hover);
+}
+
+.student-topbar {
+  border-color: var(--scolvix-line);
+  background: #fffefaf2;
+}
+
+.student-metric,
+.student-panel,
+.fee-overview,
+.profile-card,
+.profile-details {
+  border-color: var(--scolvix-line);
+  border-radius: 12px;
+  background: var(--scolvix-surface);
+  box-shadow: 0 5px 18px #253a320a;
+}
+
+.student-page-heading h1,
+.student-panel-heading h2 {
+  color: var(--scolvix-ink);
+}
+
+.student-page-heading p,
+.student-panel-heading button,
+.student-search {
+  color: var(--scolvix-muted);
+}
+
+.student-metric-icon.blue,
+.student-metric-icon.green {
+  background: var(--scolvix-soft-green);
+  color: var(--scolvix-primary);
+}
+
+.student-metric-icon.violet,
+.student-metric-icon.amber {
+  background: #fbf0dc;
+  color: #a76d1e;
+}
+
+.student-search:focus-within {
+  border-color: var(--scolvix-focus);
+  box-shadow: 0 0 0 3px #2f78651c;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline-color: var(--scolvix-focus);
+}

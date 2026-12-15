@@ -1,0 +1,110 @@
+:root {
+  --scolvix-forest: #214f43;
+  --scolvix-primary: #2f7865;
+  --scolvix-primary-hover: #276553;
+  --scolvix-canvas: #f6f5ef;
+  --scolvix-surface: #fffefa;
+  --scolvix-ink: #263a34;
+  --scolvix-muted: #687b72;
+  --scolvix-line: #e5e7df;
+  --scolvix-soft-green: #e7f2eb;
+  --scolvix-gold: #d79a3d;
+  --scolvix-focus: #79b4a1;
+}
+
+body {
+  color: var(--scolvix-ink);
+  background: var(--scolvix-canvas);
+}
+
+.sidebar,
+.school-sidebar,
+.super-sidebar {
+  background: linear-gradient(165deg, #28594b 0%, #1b4037 100%);
+}
+
+.nav-link.active,
+.school-nav button.active,
+.super-nav button.active {
+  background: var(--scolvix-primary);
+}
+
+.primary-button,
+.school-primary,
+.super-primary {
+  border-color: var(--scolvix-primary);
+  background: var(--scolvix-primary);
+  box-shadow: 0 4px 12px #2f78651f;
+}
+
+.primary-button:hover,
+.school-primary:hover,
+.super-primary:hover {
+  border-color: var(--scolvix-primary-hover);
+  background: var(--scolvix-primary-hover);
+}
+
+.topbar,
+.school-topbar,
+.super-topbar {
+  border-color: var(--scolvix-line);
+  background: #fffefaf2;
+}
+
+.metric-card,
+.panel,
+.school-panel,
+.super-panel,
+.subscription-cards article,
+.billing-summary > div,
+.application-card,
+.analytics-grid article {
+  border-color: var(--scolvix-line);
+  border-radius: 12px;
+  background: var(--scolvix-surface);
+  box-shadow: 0 5px 18px #253a320a;
+}
+
+.text-button,
+.panel-heading button,
+.school-icon {
+  color: var(--scolvix-primary);
+}
+
+.brand-mark,
+.school-brand-mark,
+.super-brand-mark {
+  border-radius: 12px;
+  background: #ffffff14;
+  color: #fff;
+}
+
+.global-search:focus-within,
+.school-search:focus-within,
+.super-search:focus-within {
+  border-color: var(--scolvix-focus);
+  box-shadow: 0 0 0 3px #2f78651c;
+}
+
+.global-search,
+.school-search,
+.super-search,
+.term-select,
+.quiet-select,
+.secondary-button,
+.school-filter-bar,
+.school-filter-bar select,
+.settings-card input,
+.settings-card select,
+.super-modal,
+.school-modal {
+  border-color: var(--scolvix-line);
+  border-radius: 9px;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline-color: var(--scolvix-focus);
+}

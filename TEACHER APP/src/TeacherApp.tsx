@@ -126,7 +126,7 @@ export default function TeacherApp() {
 
   return <div className="teacher-app">
     <aside className={`teacher-sidebar ${mobileOpen?'open':''}`}>
-      <div className="teacher-brand"><div className="teacher-brand-mark"><GraduationCap size={25}/></div><div><strong>EduCore</strong><small>Teacher Portal</small></div></div>
+      <div className="teacher-brand"><div className="teacher-brand-mark"><GraduationCap size={25}/></div><div><strong>SCOLVIX</strong><small>Teacher Portal</small></div></div>
       <button className="teacher-mobile-close" aria-label="Close navigation" onClick={()=>setMobileOpen(false)}><X size={18}/></button>
       <div className="teacher-nav-label">TEACHER WORKSPACE</div>
       <nav className="teacher-nav">{navigation.map(({label,icon:Icon})=><button key={label} className={page===label?'active':''} onClick={()=>navigate(label)}><Icon size={18}/><span>{label}</span>{label==='Communication'&&<i>2</i>}</button>)}</nav>
