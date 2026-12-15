@@ -8,3 +8,6 @@ BACKEND/educore.sqlite-shm
 BACKEND/educore.sqlite-wal
 BACKEND/*.log
 BACKEND/src/uploads/
+BACKEND/.env
+BACKEND/.env.*
+!BACKEND/.env.example
